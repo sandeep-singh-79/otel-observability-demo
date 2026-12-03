@@ -9,7 +9,7 @@
     <version>1.0-SNAPSHOT</version>
 
     <properties>
-        <logback.version>1.6.6</logback.version>
+        <logback.version>1.6.8</logback.version>
         <slf4j.version>2.0.20</slf4j.version>
         <restassured.version>6.3.0</restassured.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -17,7 +17,7 @@
         <env.qa>qa</env.qa>
         <surefire.version>3.6.1</surefire.version>
         <java.version>17</java.version>
-        <opentelemetry.version>1.67.0</opentelemetry.version>
+        <opentelemetry.version>1.68.0</opentelemetry.version>
     </properties>
 
     <dependencyManagement>
@@ -36,7 +36,7 @@
         <dependency>
             <groupId>org.awaitility</groupId>
             <artifactId>awaitility</artifactId>
-            <version>4.3.0</version>
+            <version>4.4.0</version>
         </dependency>
         <dependency>
             <groupId>com.github.tomakehurst</groupId>
@@ -107,7 +107,7 @@
         <dependency>
             <groupId>au.com.dius.pact</groupId>
             <artifactId>consumer</artifactId>
-            <version>4.7.6</version>
+            <version>4.7.7</version>
         </dependency>
         <dependency>
             <groupId>io.opentelemetry</groupId>
